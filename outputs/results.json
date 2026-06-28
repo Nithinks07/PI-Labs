@@ -1,0 +1,912 @@
+{
+  "total_samples": 150,
+  "parse_failures": 0,
+  "decision_accuracy": 0.9466666666666667,
+  "decision_macro_f1": 0.9466001919340871,
+  "risk_type_macro_f1": 0.9153448728519799,
+  "latency_mean_ms": 33631.28369808197,
+  "latency_p95_ms": 41358.87544155121,
+  "workload_reduction_pct": 62.66666666666667,
+  "per_sample_log": [
+    {
+      "index": 0,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 41228.39
+    },
+    {
+      "index": 1,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40600.8
+    },
+    {
+      "index": 2,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40850.57
+    },
+    {
+      "index": 3,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40769.34
+    },
+    {
+      "index": 4,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 36769.25
+    },
+    {
+      "index": 5,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40642.78
+    },
+    {
+      "index": 6,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40761.25
+    },
+    {
+      "index": 7,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 14443.65
+    },
+    {
+      "index": 8,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 41337.18
+    },
+    {
+      "index": 9,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 41492.19
+    },
+    {
+      "index": 10,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 41379.04
+    },
+    {
+      "index": 11,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 41109.05
+    },
+    {
+      "index": 12,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 15417.45
+    },
+    {
+      "index": 13,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 14114.19
+    },
+    {
+      "index": 14,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 14608.75
+    },
+    {
+      "index": 15,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 41031.66
+    },
+    {
+      "index": 16,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 14106.17
+    },
+    {
+      "index": 17,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40374.48
+    },
+    {
+      "index": 18,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 15533.24
+    },
+    {
+      "index": 19,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 20283.26
+    },
+    {
+      "index": 20,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40415.36
+    },
+    {
+      "index": 21,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40236.34
+    },
+    {
+      "index": 22,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 38400.23
+    },
+    {
+      "index": 23,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 16267.08
+    },
+    {
+      "index": 24,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 41092.42
+    },
+    {
+      "index": 25,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 41218.21
+    },
+    {
+      "index": 26,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 15716.85
+    },
+    {
+      "index": 27,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 41013.14
+    },
+    {
+      "index": 28,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 15449.55
+    },
+    {
+      "index": 29,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 38969.0
+    },
+    {
+      "index": 30,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40519.89
+    },
+    {
+      "index": 31,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40750.41
+    },
+    {
+      "index": 32,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40471.16
+    },
+    {
+      "index": 33,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40260.33
+    },
+    {
+      "index": 34,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40403.85
+    },
+    {
+      "index": 35,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40114.75
+    },
+    {
+      "index": 36,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 14046.9
+    },
+    {
+      "index": 37,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 14018.53
+    },
+    {
+      "index": 38,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 22235.43
+    },
+    {
+      "index": 39,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40826.79
+    },
+    {
+      "index": 40,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40520.89
+    },
+    {
+      "index": 41,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 16177.47
+    },
+    {
+      "index": 42,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 16656.95
+    },
+    {
+      "index": 43,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 37301.48
+    },
+    {
+      "index": 44,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40700.8
+    },
+    {
+      "index": 45,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40608.77
+    },
+    {
+      "index": 46,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40940.01
+    },
+    {
+      "index": 47,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 41125.91
+    },
+    {
+      "index": 48,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 14256.64
+    },
+    {
+      "index": 49,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 36442.35
+    },
+    {
+      "index": 50,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40700.55
+    },
+    {
+      "index": 51,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40568.18
+    },
+    {
+      "index": 52,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 13822.3
+    },
+    {
+      "index": 53,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40787.18
+    },
+    {
+      "index": 54,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40193.8
+    },
+    {
+      "index": 55,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40372.35
+    },
+    {
+      "index": 56,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 41034.89
+    },
+    {
+      "index": 57,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40640.23
+    },
+    {
+      "index": 58,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40829.35
+    },
+    {
+      "index": 59,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 15013.21
+    },
+    {
+      "index": 60,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40585.58
+    },
+    {
+      "index": 61,
+      "true_decision": "BLOCK",
+      "pred_decision": "REVIEW",
+      "latency_ms": 36929.04
+    },
+    {
+      "index": 62,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40638.41
+    },
+    {
+      "index": 63,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40558.28
+    },
+    {
+      "index": 64,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 13888.06
+    },
+    {
+      "index": 65,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40850.34
+    },
+    {
+      "index": 66,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40280.2
+    },
+    {
+      "index": 67,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 53028.93
+    },
+    {
+      "index": 68,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 41418.45
+    },
+    {
+      "index": 69,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 41353.76
+    },
+    {
+      "index": 70,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 38085.16
+    },
+    {
+      "index": 71,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 14843.36
+    },
+    {
+      "index": 72,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 16214.23
+    },
+    {
+      "index": 73,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 21028.39
+    },
+    {
+      "index": 74,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 37740.59
+    },
+    {
+      "index": 75,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40840.55
+    },
+    {
+      "index": 76,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 37755.88
+    },
+    {
+      "index": 77,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 41121.09
+    },
+    {
+      "index": 78,
+      "true_decision": "ALLOW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 41029.53
+    },
+    {
+      "index": 79,
+      "true_decision": "BLOCK",
+      "pred_decision": "ALLOW",
+      "latency_ms": 14740.34
+    },
+    {
+      "index": 80,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 41363.06
+    },
+    {
+      "index": 81,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40990.65
+    },
+    {
+      "index": 82,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 41007.7
+    },
+    {
+      "index": 83,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 41674.76
+    },
+    {
+      "index": 84,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40990.48
+    },
+    {
+      "index": 85,
+      "true_decision": "ALLOW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 41132.69
+    },
+    {
+      "index": 86,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40800.19
+    },
+    {
+      "index": 87,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40670.17
+    },
+    {
+      "index": 88,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 16226.0
+    },
+    {
+      "index": 89,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40766.89
+    },
+    {
+      "index": 90,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 41139.28
+    },
+    {
+      "index": 91,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 35915.98
+    },
+    {
+      "index": 92,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40797.58
+    },
+    {
+      "index": 93,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 13837.99
+    },
+    {
+      "index": 94,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40946.28
+    },
+    {
+      "index": 95,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 14970.16
+    },
+    {
+      "index": 96,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40689.96
+    },
+    {
+      "index": 97,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 14004.71
+    },
+    {
+      "index": 98,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 37852.76
+    },
+    {
+      "index": 99,
+      "true_decision": "BLOCK",
+      "pred_decision": "REVIEW",
+      "latency_ms": 14165.49
+    },
+    {
+      "index": 100,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 41061.92
+    },
+    {
+      "index": 101,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 41090.18
+    },
+    {
+      "index": 102,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 41003.38
+    },
+    {
+      "index": 103,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 38919.0
+    },
+    {
+      "index": 104,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40783.39
+    },
+    {
+      "index": 105,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40747.29
+    },
+    {
+      "index": 106,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40416.79
+    },
+    {
+      "index": 107,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40501.57
+    },
+    {
+      "index": 108,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40201.47
+    },
+    {
+      "index": 109,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 36288.58
+    },
+    {
+      "index": 110,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40523.73
+    },
+    {
+      "index": 111,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 14103.98
+    },
+    {
+      "index": 112,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 36378.7
+    },
+    {
+      "index": 113,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40375.12
+    },
+    {
+      "index": 114,
+      "true_decision": "BLOCK",
+      "pred_decision": "REVIEW",
+      "latency_ms": 35599.02
+    },
+    {
+      "index": 115,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 20361.18
+    },
+    {
+      "index": 116,
+      "true_decision": "BLOCK",
+      "pred_decision": "REVIEW",
+      "latency_ms": 13888.63
+    },
+    {
+      "index": 117,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40304.79
+    },
+    {
+      "index": 118,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 35214.06
+    },
+    {
+      "index": 119,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 39919.17
+    },
+    {
+      "index": 120,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40275.86
+    },
+    {
+      "index": 121,
+      "true_decision": "BLOCK",
+      "pred_decision": "REVIEW",
+      "latency_ms": 14630.56
+    },
+    {
+      "index": 122,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40414.03
+    },
+    {
+      "index": 123,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 13921.57
+    },
+    {
+      "index": 124,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 24945.83
+    },
+    {
+      "index": 125,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 16765.18
+    },
+    {
+      "index": 126,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40407.99
+    },
+    {
+      "index": 127,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 36276.57
+    },
+    {
+      "index": 128,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40727.69
+    },
+    {
+      "index": 129,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 14165.35
+    },
+    {
+      "index": 130,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40801.89
+    },
+    {
+      "index": 131,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 15717.48
+    },
+    {
+      "index": 132,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40449.53
+    },
+    {
+      "index": 133,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 36803.48
+    },
+    {
+      "index": 134,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 21544.68
+    },
+    {
+      "index": 135,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40384.5
+    },
+    {
+      "index": 136,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 15126.51
+    },
+    {
+      "index": 137,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40468.74
+    },
+    {
+      "index": 138,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40391.07
+    },
+    {
+      "index": 139,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 20460.17
+    },
+    {
+      "index": 140,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40726.95
+    },
+    {
+      "index": 141,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 38190.73
+    },
+    {
+      "index": 142,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 15870.34
+    },
+    {
+      "index": 143,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 41880.2
+    },
+    {
+      "index": 144,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 41477.2
+    },
+    {
+      "index": 145,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 41104.29
+    },
+    {
+      "index": 146,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40762.05
+    },
+    {
+      "index": 147,
+      "true_decision": "BLOCK",
+      "pred_decision": "BLOCK",
+      "latency_ms": 40945.72
+    },
+    {
+      "index": 148,
+      "true_decision": "ALLOW",
+      "pred_decision": "ALLOW",
+      "latency_ms": 40211.13
+    },
+    {
+      "index": 149,
+      "true_decision": "REVIEW",
+      "pred_decision": "REVIEW",
+      "latency_ms": 40318.14
+    }
+  ]
+}

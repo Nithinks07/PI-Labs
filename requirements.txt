@@ -1,0 +1,22 @@
+# ─── Baseline models (already used) ──────────────────────────────────────
+pandas
+scikit-learn
+joblib
+matplotlib
+seaborn
+
+# ─── HuggingFace core ─────────────────────────────────────────────────────
+transformers==4.43.0
+datasets
+accelerate==0.31.0
+sentencepiece
+protobuf
+einops
+
+# ─── QLoRA fine-tuning stack ──────────────────────────────────────────────
+peft==0.11.1
+trl==0.9.6
+bitsandbytes==0.43.1     # 4-bit NF4 quantisation (Linux / Colab / Kaggle)
+
+# ─── Evaluation & metrics ─────────────────────────────────────────────────
+numpy
